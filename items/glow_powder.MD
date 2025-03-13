@@ -13,8 +13,8 @@
 
 ### Recipes
 #### Glow Mucus
-![Glow Mucus](item/png/Glow_Mucus.png)
+![Glow Mucus](png/Glow_Mucus.png)
 #### Glowstone Dust
-![Glowstone Dust](item/png/Glowstone_Dust.png)
+![Glowstone Dust](png/Glowstone_Dust.png)
 #### Glow Ink Sac
-![Glow Ink Sac](item/png/Glow_Ink_Sac.png)
+![Glow Ink Sac](png/Glow_Ink_Sac.png)
