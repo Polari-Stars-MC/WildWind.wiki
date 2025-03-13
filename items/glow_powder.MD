@@ -1,4 +1,4 @@
-# wild_wind:glow powder
+wild_wind:glow_powder
 
 ### I18n
 - en_us: Glow Powder
