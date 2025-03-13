@@ -11,6 +11,11 @@
 - Firefly loot. 50%
 - Looting enchantment +1*level
 
+### Using
+#### Right Click
+LivingEntity->Glow Effect 15s
+Squid-> Glow Squid
+
 ### Recipes
 #### Glow Mucus
 ![Glow Mucus](png/Glow_Mucus.png)
@@ -18,3 +23,5 @@
 ![Glowstone Dust](png/Glowstone_Dust.png)
 #### Glow Ink Sac
 ![Glow Ink Sac](png/Glow_Ink_Sac.png)
+#### Potion of Gleaming
+![Potion of Gleaming](png/Potion_of_Gleaming.png) 3min level 0
